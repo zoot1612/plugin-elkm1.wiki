@@ -11,9 +11,9 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 Configuring an Elk User with an access code to use from the ISY
 
 *     Go to Users
-* *         Select the user that you want to use for the ISY connection
-* *         Ensure the user has a 4 or 6 digit access code defined
-* *         Select the following checkboxes:
++         Select the user that you want to use for the ISY connection
++         Ensure the user has a 4 or 6 digit access code defined
++         Select the following checkboxes:
 * * *             Arm
 * * *             Disarm
 * * *             Bypass

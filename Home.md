@@ -2,10 +2,10 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 
 
 ## Requirements
-    ELK M1 Gold 
-    ELK M1XEP
-    Elk M1 user configured with a 4 or 6 digit access code that is allowed to Arm, Disarm and Bypass the alarm.
-    Enable non-secure communications.
+* ELK M1 Gold 
+* ELK M1XEP
+* Elk M1 user configured with a 4 or 6 digit access code that is allowed to Arm, Disarm and Bypass the alarm.
+* Enable non-secure communications.
 
 ## Configuring an Elk User with an access code
 * Go to Users
@@ -38,6 +38,7 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
       * If you have changed your IP address config, you may need to reboot the M1XEP
 --Click the [Reboot] button to reboot the M1XEP
       * Close the M1XEP setup window
+
 * If that works, you should see the indicator in the lower left corner of the ElkRP2 window change from Red to Green, and indicated that the M1g is "Connected"
 * Now go back to the 'Account Details' in the ElkRP2 software and change the port back to the secure port for Elk RP2 (2601 by default)
    * Go to M1XEP TCP/IP Settings page if you forgot the secure port number

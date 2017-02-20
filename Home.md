@@ -30,6 +30,7 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 
 * Enable the non-secure port for M1XEP
    * Go to Account Details, click the [M1XEP setup] button
+![RP Account Page](https://cloud.githubusercontent.com/assets/11592380/23110406/28171100-f75c-11e6-8b9c-bc51a46bb9ee.png)
    * In the M1XEP Setup Window perform the following steps:-
       * choose the TCP/IP Settings tab
       * Select the Enable non-secure port Checkbox

@@ -2,22 +2,20 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 
 
 ## Requirements
-    ELK M1 Gold (4) with firmware 4.6.4 or above
-    ELK M1 Gold (5) with firmware 5.2.4 or above
-    ELK M1XEP with firmware 1.3.28 or above
+    ELK M1 Gold 
+    ELK M1XEP
     Elk M1 user configured with a 4 or 6 digit access code that is allowed to Arm, Disarm and Bypass the alarm.
     Enable non-secure communications.
 
 ## Configuring an Elk User with an access code
-
 * Go to Users
-   * Select the user that you want to use for the ISY connection
+   * Select the user that you want to use for the connection
    * Ensure the user has a 4 or 6 digit access code defined
-   * Select the following checkboxes:
+   * Select the following checkboxes: -
       * Arm
       * Disarm
       * Bypass
-   * Make sure the following are not selected:
+   * Make sure the following are not selected: -
       * Access
    * Click the [Send To Control] Button
 * Go to Globals
@@ -32,4 +30,14 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 
 * Enable the non-secure port for M1XEP
    * Go to Account Details, click the [M1XEP setup] button
-![](http://wiki.universal-devices.com/index.php?title=File:ElkRP2accountDetails-M1XEP_Setup_Button.png)
+   * In the M1XEP Setup Window perform the following steps:-
+      * choose the TCP/IP Settings tab
+      * Select the Enable non-secure port Checkbox
+      * If you are using a static IP address for the M1XEP (this is recommended) then verify that the IP settings are still correct
+      * Click the [Send] button to update the M1XEP with your changes
+      * If you have changed your IP address config, you may need to reboot the M1XEP
+--Click the [Reboot] button to reboot the M1XEP
+      * Close the M1XEP setup window
+* If that works, you should see the indicator in the lower left corner of the ElkRP2 window change from Red to Green, and indicated that the M1g is "Connected"
+* Now go back to the 'Account Details' in the ElkRP2 software and change the port back to the secure port for Elk RP2 (2601 by default)
+   * Go to M1XEP TCP/IP Settings page if you forgot the secure port number

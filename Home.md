@@ -11,19 +11,19 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 Configuring an Elk User with an access code to use from the ISY
 
 *     Go to Users
-*         Select the user that you want to use for the ISY connection
-*         Ensure the user has a 4 or 6 digit access code defined
-*         Select the following checkboxes:
-*             Arm
-*             Disarm
-*             Bypass
-*         Make sure the following are not selected:
-*             Access
-*         Click the [Send To Control] Button
+**         Select the user that you want to use for the ISY connection
+**         Ensure the user has a 4 or 6 digit access code defined
+**         Select the following checkboxes:
+***             Arm
+***             Disarm
+***             Bypass
+**         Make sure the following are not selected:
+***             Access
+**         Click the [Send To Control] Button
 *     Go to Globals
-*         Select the G29-G42 tab
-*         Select all six Serial Port 0 checkboxes
-*         Click [Send to Control] button (you may need to connect first)
+**         Select the G29-G42 tab
+**         Select all six Serial Port 0 checkboxes
+**         Click [Send to Control] button (you may need to connect first)
 *     Select Save (under the main menu bar)
 
 Enabling Non-Secure Communications on the Elk

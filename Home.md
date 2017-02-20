@@ -1,10 +1,9 @@
-# Welcome to the plugin-elkm1 wiki!
+The following is an excerpt from [http://wiki.universal-devices.com/index.php?title=ISY-994i_Series_INSTEON:ELK_Security_Module](http://wiki.universal-devices.com/index.php?title=ISY-994i_Series_INSTEON:ELK_Security_Module)
 
-## This plugin requires the non-encrypted port to be enabled.
 
-1. choose the TCP/IP Settings tab
-2. Select the Enable non-secure port Checkbox
-3. If you are using a static IP address for the M1XEP (this is recommended) then verify that the IP settings are still correct
-4. Click the [Send] button to update the M1XEP with your changes
-5. If you have changed your IP address config, you may need to reboot the M1XEP--Click the [Reboot] button to reboot the M1XEP
-6. Close the M1XEP setup window
+## Requirements
+    ELK M1 Gold (4) with firmware 4.6.4 or above
+    ELK M1 Gold (5) with firmware 5.2.4 or above
+    ELK M1XEP with firmware 1.3.28 or above
+    Elk M1 user configured with a 4 or 6 digit access code that is allowed to Arm, Disarm and Bypass the alarm.
+    Enable non-secure communications.

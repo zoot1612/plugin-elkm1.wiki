@@ -32,3 +32,4 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
 
 * Enable the non-secure port for M1XEP
    * Go to Account Details, click the [M1XEP setup] button
+![](http://wiki.universal-devices.com/index.php?title=File:ElkRP2accountDetails-M1XEP_Setup_Button.png)

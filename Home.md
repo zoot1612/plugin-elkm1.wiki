@@ -41,7 +41,11 @@ The following is an excerpt from [http://wiki.universal-devices.com/index.php?ti
       * If you have changed your IP address config, you may need to reboot the M1XEP
 --Click the [Reboot] button to reboot the M1XEP
       * Close the M1XEP setup window
+* Test the connection to M1XEP via a non-secure socket (This is how the ISY will talk to the Elk, so let's make sure it is working correctly)
 
+   * (1) In Account Details, change the port to the non-secure port (e.g. 2101)
+   * (2) Try to connect to the Elk (Connection -> Network)
+![RP Account Network](https://cloud.githubusercontent.com/assets/11592380/23110604/934d6658-f75d-11e6-8496-d3797ebd0abe.png)
 * If that works, you should see the indicator in the lower left corner of the ElkRP2 window change from Red to Green, and indicated that the M1g is "Connected"
 * Now go back to the 'Account Details' in the ElkRP2 software and change the port back to the secure port for Elk RP2 (2601 by default)
    * Go to M1XEP TCP/IP Settings page if you forgot the secure port number

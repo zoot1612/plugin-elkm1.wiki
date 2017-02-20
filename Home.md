@@ -23,7 +23,8 @@ Download latest version here: -
 **Note: - If upgrading from version 2.19 some devices are handled differently and old devices may not be compatible. If possible it is suggested that you delete original device and start with default device template.**
 
 ## Usage
-### TBA
+### Outputs
+Outputs are created using Reply With ASCII String Text Descriptions (SD).
 
 ### The following is an excerpt from [http://wiki.universal-devices.com/index.php?title=ISY-994i_Series_INSTEON:ELK_Security_Module](http://wiki.universal-devices.com/index.php?title=ISY-994i_Series_INSTEON:ELK_Security_Module)
 
